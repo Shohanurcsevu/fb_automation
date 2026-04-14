@@ -1,0 +1,89 @@
+{
+  "fullTextLength": 4908,
+  "hasLakshmipur": false,
+  "hasSomajseba": false,
+  "cometCount": 5,
+  "authorOccurrences": 9,
+  "segments": [
+    {
+      "index": 0,
+      "length": 37,
+      "dotIndex": -1,
+      "afterDotSnippet": "NO_DOT",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 1,
+      "length": 184,
+      "dotIndex": -1,
+      "afterDotSnippet": "NO_DOT",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 2,
+      "length": 809,
+      "dotIndex": 409,
+      "afterDotSnippet": "Terms\n \n · Advertising\n \n · Ad choices \n \n · Cookies\n \n · More\nPosts\nFilters\nPinned post\nOther posts",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 3,
+      "length": 291,
+      "dotIndex": 123,
+      "afterDotSnippet": "#অনলাইন_বদলি_সংক্রান্ত… See more\n828\n62\n2\nView more comments\nSk Ruhi\nভাইয়া যুব উন্নয়ন অধিদপ্তরের পর",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 4,
+      "length": 503,
+      "dotIndex": -1,
+      "afterDotSnippet": "NO_DOT",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 5,
+      "length": 366,
+      "dotIndex": 123,
+      "afterDotSnippet": "জেলা প্রশাসকের কার্যালয় নওগাঁ,  পরীক্ষা নিয়ে আপডেট দিয়েছিলাম,  ফাইনালি ২৪ এপ্রিল সকাল ১০ টায় পরীক্ষা",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 6,
+      "length": 512,
+      "dotIndex": -1,
+      "afterDotSnippet": "NO_DOT",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 7,
+      "length": 657,
+      "dotIndex": 123,
+      "afterDotSnippet": "বাংলাদেশ হাওড় ও জলাভূমি উন্নয়ন অধিদপ্তরে বিভিন্ন পদের  পরীক্ষা ২৫ এপ্রিল ১০:০০- ১১:৩০ মি প: অনুষ্ঠিত",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 8,
+      "length": 796,
+      "dotIndex": 123,
+      "afterDotSnippet": "সিভিল সার্জন বগুড়া দ্রুতই আপনাদের রি সার্কুলার দিবে,  সাথে আরো কয়েকটা জেলার।\n995\n112\nView more comme",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    },
+    {
+      "index": 9,
+      "length": 618,
+      "dotIndex": 123,
+      "afterDotSnippet": "১৯তম/৯ম নিবন্ধন বিজ্ঞপ্তি প্রকাশের জন্য শূন্য পদের চাহিদা দেওয়ার সময় আরো তিন দিন বৃদ্ধি করা হয়েছে অর",
+      "hasLakshmipur": false,
+      "hasSomajseba": false
+    }
+  ]
+}
